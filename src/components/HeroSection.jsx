@@ -1,7 +1,4 @@
 import { Avocado, Mango, Banana } from './FruitSVG';
-import Model3D from './Model3D';
-import MangoModel from './MangoModel';
-import BananaModel from './BananaModel';
 
 export default function HeroSection() {
   return (
@@ -16,30 +13,6 @@ export default function HeroSection() {
       paddingTop: '40px',
       paddingBottom: '100px',
     }}>
-
-      {/* 3D Avocado - left side */}
-      <div style={{
-        position: 'absolute',
-        top: '-5%',
-        left: '-5%',
-        width: '800px',
-        height: '800px',
-        zIndex: 5,
-      }}>
-        <Model3D />
-      </div>
-
-      {/* 3D Mango - right side */}
-      <div style={{
-        position: 'absolute',
-        top: '0%',
-        right: '0%',
-        width: '800px',
-        height: '800px',
-        zIndex: 5,
-      }}>
-        <MangoModel />
-      </div>
 
       {/* Text above banana */}
       <div style={{
@@ -68,19 +41,6 @@ export default function HeroSection() {
           VEGETABLES, CONNECTING LOCAL AND INTERNATIONAL PRODUCERS WITH<br/>
           THE MOST DEMANDING MARKETS.
         </p>
-      </div>
-
-      {/* 3D Banana - bottom center */}
-      <div style={{
-        position: 'absolute',
-        bottom: '-15%',
-        left: '50%',
-        transform: 'translateX(-50%)',
-        width: '100%',
-        height: '500px',
-        zIndex: 5,
-      }}>
-        <BananaModel />
       </div>
 
       {/* Main content */}
