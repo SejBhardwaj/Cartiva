@@ -1,5 +1,6 @@
 import './index.css'
 import Navbar from './components/Navbar'
+import FruitPhysicsHero from './components/FruitPhysicsHero'
 import HeroSection from './components/HeroSection'
 import EditorialSection from './components/EditorialSection'
 import ProductLabels from './components/ProductLabels'
@@ -11,6 +12,7 @@ function App() {
   return (
     <div style={{ background: '#F5F3ED', minHeight: '100vh' }}>
       <Navbar />
+      <FruitPhysicsHero />
       <HeroSection />
       <EditorialSection />
       <ProductLabels />
